@@ -27,7 +27,7 @@
     "clsx": "^2.1.1",
     "globby": "^16.2.4",
     "isbinaryfile": "6.0.0",
-    "mermaid": "^12.3.0",
+    "mermaid": "^12.4.0",
     "opener": "^1.5.2",
     "pantsdown": "2.3.6",
     "react": "^19.3.1",
