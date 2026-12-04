@@ -48,7 +48,7 @@
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.1",
     "typescript": "7.0.2"
   },
   "commitlint": {
