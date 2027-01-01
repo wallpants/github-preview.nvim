@@ -47,7 +47,7 @@
     "husky": "^9.1.7",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxlint-tsgolint": "^7.1.2000",
     "semantic-release": "^25.0.9",
     "typescript": "7.0.2"
   },
